@@ -74,8 +74,9 @@ Route for the swagger-ui component. It defaults to a any route on C</swagger-ui>
 
 Url for the JSON Swagger specification. It defaults to C</v1>.
 
+B<NOTE:>
 L<Mojolicious::Plugin::OpenAPI> can expose the JSON Swagger spec under the base path route. 
-You can poijust point the path in her and it will automatically work.
+You can just point the path in her and it will automatically work.
 
 =head1 AUTHOR
 
