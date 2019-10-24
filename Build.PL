@@ -14,7 +14,7 @@ my $builder = Module::Build->new(
     share_dir => 'share',
 
     requires => {
-        'Mojolicious' => undef,
+        'Mojolicious' => '8.25',
     },
 );
 
