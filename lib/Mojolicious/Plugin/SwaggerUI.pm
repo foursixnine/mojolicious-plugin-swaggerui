@@ -45,7 +45,7 @@ sub register {
 
 =head1 DESCRIPTION
 
-The plugin allows you to run the Swagger UI component inside your Mojolicious app.
+The plugin allows you to run the Swagger UI component inside your Mojolicious application.
 
 =begin html
 

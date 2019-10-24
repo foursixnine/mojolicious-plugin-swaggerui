@@ -2,5 +2,3 @@ _build/
 blib/
 Build
 MYMETA.*
-
-.vscode/
