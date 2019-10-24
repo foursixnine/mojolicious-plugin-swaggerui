@@ -33,7 +33,7 @@ sub register {
 
 =head1 NAME
 
-    Mojolicious::Plugin::SwaggerUI - Swagger UI plugin for Mojolicious
+Mojolicious::Plugin::SwaggerUI - Swagger UI plugin for Mojolicious
 
 =head1 SYNOPSIS
 
