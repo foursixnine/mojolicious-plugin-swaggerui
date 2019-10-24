@@ -1,0 +1,8 @@
+#!include_default
+
+\B\.vscode
+\B\.dockerignore
+\B\.gitlab-ci.yml
+^docker-compose\.yaml$
+^Dockerfile$
+^README\.md$

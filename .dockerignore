@@ -1,0 +1,10 @@
+.vscode/
+.git/
+.gitignore
+
+.gitlab-ci.yml
+
+.dockerignore
+docker-compose.yaml
+
+README.md
