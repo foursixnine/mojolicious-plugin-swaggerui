@@ -37,15 +37,45 @@ sub register {
 
 =head1 SYNOPSIS
 
+    # Mojolicious Lite
+    plugin 'SwaggerUI' => {
+        route => app->routes()->any('/swagger'),
+        url => '/swagger.json',
+    };
+
 =head1 DESCRIPTION
+
+The plugin allows you to run the Swagger UI component inside your Mojolicious app.
+
+=begin html
+
+<p>
+    <img alt="Screenshot" 
+        src="https://gitlab.com/marghidanu/mojolicious-plugin-swaggerui/raw/master/share/images/Screenshot.png?inline=true">
+</p>
+
+=end html
 
 =head1 OPTIONS
 
 =head2 route
 
+    plugin 'SwaggerUI' => { 
+        route => app()->routes()->any('/swagger') 
+    };
+
+Route for the swagger-ui component. It defaults to a any route on C</swagger-ui>
+
 =head2 url
 
-=head1 BUNDLED FILES
+    plugin 'SwaggerUI' => {
+        url => '/swagger.json'
+    };
+
+Url for the JSON Swagger specification. It defaults to C</v1>.
+
+L<Mojolicious::Plugin::OpenAPI> can expose the JSON Swagger spec under the base path route. 
+You can poijust point the path in her and it will automatically work.
 
 =head1 AUTHOR
 
