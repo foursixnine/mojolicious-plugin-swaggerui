@@ -5,7 +5,7 @@ Swagger UI plugin for Mojolicious
 
 [![pipeline status](https://gitlab.com/marghidanu/mojolicious-plugin-swaggerui/badges/master/pipeline.svg)](https://gitlab.com/marghidanu/mojolicious-plugin-swaggerui/commits/master)
 
-### Synopsis
+## Synopsis
 ```perl
     # Mojolicious Lite
     plugin 'SwaggerUI' => {
