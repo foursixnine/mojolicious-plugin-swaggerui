@@ -21,11 +21,11 @@ sub register {
 
     # --- Adding the route
     my $url = $config->{url} // '/v1';
-    my $title = $config->{title} // 'Swagger UI';                                                                                                                                            
-    my $favicon = undef;                                                                                                
-    if (defined $config->{favicon} and $app->static()->file($config->{favicon})) {                                      
-        $favicon = $config->{favicon};                                                                                  
-    }
+    my $title = $config->{title} // 'Swagger UI';
+    my $favicon
+        = (defined $config->{favicon} and $app->static()->file($config->{favicon}))
+        ? $config->{favicon}
+        : undef;
 
     $prefix->get(q(/) => { url => $url, title => $title, favicon => $favicon })
         ->name('swagger_ui');
