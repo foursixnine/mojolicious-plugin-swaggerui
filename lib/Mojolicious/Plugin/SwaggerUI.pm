@@ -115,7 +115,11 @@ In case of non existence mojolicious default favicon will be displayed.
 
 =head1 AUTHOR
 
-Tudor Marghidanu L<tudor@marghidanu.com>
+Tudor Marghidanu C<tudor@marghidanu.com>
+
+=head1 CREDITS
+
+Gaurav Rai C<gauravrai7860@gmail.com>
 
 =head1 COPYRIGHT AND LICENSE
 
