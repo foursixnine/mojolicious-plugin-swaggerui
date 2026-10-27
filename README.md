@@ -33,7 +33,7 @@ The plugin allows you to run the Swagger UI component inside your Mojolicious ap
         route => app()->routes()->any('/swagger') 
     };
 ```
-Route for the swagger-ui component. It defaults to a any route on /swagger-ui
+Route object or path for the swagger-ui component. A path string becomes an any route. It defaults to /swagger-ui.
 
 ### url
 ```perl

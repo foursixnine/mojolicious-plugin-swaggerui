@@ -10,7 +10,8 @@ our $VERSION = '0.0.0';
 sub register {
     my ($self, $app, $config) = @_;
 
-    my $prefix = $config->{route} // $app->routes()->any('/swagger-ui');
+    my $prefix = $config->{route} // '/swagger-ui';
+    $prefix = $app->routes()->any($prefix) unless ref($prefix);
 
     # --- Configuring the Mojolicious path resolvers
     my $resources = path(dist_dir('Mojolicious-Plugin-SwaggerUI'))
@@ -80,7 +81,7 @@ The plugin allows you to run the Swagger UI component inside your Mojolicious ap
         route => app()->routes()->any('/swagger') 
     };
 
-Route for the swagger-ui component. It defaults to a any route on C</swagger-ui>
+Route object or path for the swagger-ui component. A path string becomes an any route. It defaults to C</swagger-ui>.
 
 =head2 url
 
