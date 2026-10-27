@@ -3,7 +3,7 @@
     <title><%= $title %></title>
     <link rel="stylesheet" type="text/css" href="/swagger-ui/swagger-ui.css">
     % if (defined $favicon) {                                                                                           
-       <link rel="icon" type="image/png" href=<%= $favicon %> />                                                        
+       <link rel="icon" type="image/png" href="<%= $favicon %>" />                                                        
     % }
     <style>
       html
@@ -35,7 +35,7 @@
     <script>
         window.onload = function () {
             const ui = SwaggerUIBundle({
-                url: "<%= $url %>",
+                url: <%== Mojo::JSON::to_json($url) %>,
                 dom_id: '#swagger-ui',
                 presets: [
                     SwaggerUIBundle.presets.apis,
