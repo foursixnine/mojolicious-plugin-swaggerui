@@ -1,9 +1,9 @@
 <html>
 <head>
     <title><%= $title %></title>
-    <link rel="stylesheet" type="text/css" href="/swagger-ui/swagger-ui.css">
+    <link rel="stylesheet" type="text/css" href="<%= url_for(q{/swagger-ui/swagger-ui.css}) %>">
     % if (defined $favicon) {                                                                                           
-       <link rel="icon" type="image/png" href="<%= $favicon %>" />                                                        
+       <link rel="icon" type="image/png" href="<%= url_for($favicon) %>" />                                                        
     % }
     <style>
       html
@@ -29,13 +29,13 @@
 <body>
     <div id="swagger-ui"></div>
 
-    <script src="/swagger-ui/swagger-ui-bundle.js"></script>
-    <script src="/swagger-ui/swagger-ui-standalone-preset.js"></script>
+    <script src="<%= url_for(q{/swagger-ui/swagger-ui-bundle.js}) %>"></script>
+    <script src="<%= url_for(q{/swagger-ui/swagger-ui-standalone-preset.js}) %>"></script>
 
     <script>
         window.onload = function () {
             const ui = SwaggerUIBundle({
-                url: <%== Mojo::JSON::to_json($url) %>,
+                url: <%== Mojo::JSON::to_json(url_for($url)->to_string()) %>,
                 dom_id: '#swagger-ui',
                 presets: [
                     SwaggerUIBundle.presets.apis,
