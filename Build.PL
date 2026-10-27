@@ -26,7 +26,8 @@ my $builder = Module::Build->new(
     share_dir => 'share',
 
     requires => {
-        'Mojolicious' => '8.25',
+        'File::ShareDir' => '1.00',
+        'Mojolicious' => '9.48',
     },
 );
 
